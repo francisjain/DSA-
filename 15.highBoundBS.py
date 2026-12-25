@@ -11,5 +11,5 @@ def highBound(arr,tar):
 
 
 print(highBound([2, 3, 7, 10, 11, 11, 25],9))
-print(highBound([2, 3, 7, 10, 11, 11, 25],11))
+print(highBound([2, 3, 7, 10, 11, 11,11, 25],11))
 print(highBound([2, 3, 7, 10, 11, 11, 25],100))

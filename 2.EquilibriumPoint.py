@@ -46,5 +46,7 @@ def findEquilibrium( arr):
 print(findEquilibrium([1, 2, 0, 3]))              # expected 2
 print(findEquilibrium([1, 1, 1, 1]))              # expected -1
 print(findEquilibrium([-7, 1, 5, 2, -4, 3, 0]))   # expected 3
+
+
                 
 
